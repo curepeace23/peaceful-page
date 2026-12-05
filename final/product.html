@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+
+    <title></title>
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://use.typekit.net/vkd7via.css">
+</head>
+
+<body>
+    <div class="projects" style="color: red;">
+        <marquee>2026 No Ghost Just a Shell© 2025 Blood Rave© 2025 Sacred Geometry© 2025 Evolve/Lovvee© 2024 I Still
+            Believe
+            in
+            Your Eyes© 2024 Cyan©</marquee>
+    </div>
+
+
+    <div class="product">
+        <div class="main-image">
+            <img id="main" src="assets/manifesto/6wordcover.png">
+        </div>
+
+        <div class="thumbs">
+            <img src="assets/manifesto/6wordcover.png" class="active">
+            <img src="assets/manifesto/6word2.jpg">
+            <img src="assets/manifesto/6word3.jpg">
+            <img src="assets/manifesto/6word4.jpg">
+            <img src="assets/manifesto/6word9.jpg">
+            <img src="assets/manifesto/6word10.jpg">
+            <img src="assets/manifesto/6word5.jpg">
+            <img src="assets/manifesto/6word6.jpg">
+            <img src="assets/manifesto/6word7.jpg">
+            <img src="assets/manifesto/6word8.jpg">
+            <img src="assets/manifesto/6word11.png">
+        </div>
+
+        <div class="details" style="color: rgb(255, 255, 255);">
+            <h2>I Still Believe in Your Eyes</h2>
+            <p>(2024)</p>
+            <ul>
+                <li>5.5"x8.5"</li>
+                <li>20 pages</li>
+                <li>Saddle-stitched with red thread</li>
+            </ul>
+        </div>
+    </div>
+
+
+    <script>
+        var main = document.getElementById('main');
+        var thumbs = document.querySelectorAll('.thumbs img');
+
+        thumbs.forEach(function (thumb) {
+            thumb.addEventListener('click', function () {
+                main.src = thumb.src;
+                thumbs.forEach(function (t) { t.classList.remove('active'); });
+                thumb.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+<footer>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <p>LINKS</p>
+    <p><a href="mailto:anneliejapp@gmail.com">anneliejapp@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/3d_kawaiii/">IG: 3D_kawaiii</a></p>
+    <p>ANNELIE JAPP 2026</p>
+</footer>
+
+</html>

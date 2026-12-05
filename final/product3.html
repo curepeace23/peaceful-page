@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+
+    <title></title>
+    <link rel="stylesheet" href="product3.css">
+    <link rel="stylesheet" href="https://use.typekit.net/vkd7via.css">
+</head>
+
+<body>
+    <div class="projects" style="color: red;">
+        <marquee>2026 No Ghost Just a Shell© 2025 Blood Rave© 2025 Sacred Geometry© 2025 Evolve/Lovvee© 2024 I Still
+            Believe
+            in
+            Your Eyes© 2024 Cyan©</marquee>
+    </div>
+
+
+    <div class="product">
+        <div class="main-image">
+            <img id="main" src="assets/cyan/cyanbook1.jpg">
+        </div>
+
+        <div class="thumbs">
+            <img src="assets/cyan/cyanbook1.jpg" class="active">
+            <img src="assets/cyan/cyanbook2.jpg">
+            <img src="assets/cyan/cyanbook3.jpg">
+            <img src="assets/cyan/cyanbook4.jpg">
+        </div>
+
+        <div class="details" style="color: rgb(255, 255, 255);">
+            <h2>Cyan</h2>
+            <p>(2024)</p>
+            <ul>
+                <li>8"x8"</li>
+                <li>4 pages</li>
+                <li>Spiral-bound booklet</li>
+            </ul>
+        </div>
+    </div>
+
+
+    <script>
+        var main = document.getElementById('main');
+        var thumbs = document.querySelectorAll('.thumbs img');
+
+        thumbs.forEach(function (thumb) {
+            thumb.addEventListener('click', function () {
+                main.src = thumb.src;
+                thumbs.forEach(function (t) { t.classList.remove('active'); });
+                thumb.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+<footer>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <p>LINKS</p>
+    <p><a href="mailto:anneliejapp@gmail.com">anneliejapp@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/3d_kawaiii/">IG: 3D_kawaiii</a></p>
+    <p>ANNELIE JAPP 2026</p>
+</footer>
+
+</html>

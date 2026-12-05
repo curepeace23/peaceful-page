@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+
+    <title></title>
+    <link rel="stylesheet" href="product6.css">
+    <link rel="stylesheet" href="https://use.typekit.net/vkd7via.css">
+</head>
+
+<body>
+    <div class="projects" style="color: red;">
+        <marquee>2026 No Ghost Just a Shell© 2025 Blood Rave© 2025 Sacred Geometry© 2025 Evolve/Lovvee© 2024 I Still
+            Believe
+            in
+            Your Eyes© 2024 Cyan©</marquee>
+    </div>
+
+
+    <div class="product">
+        <div class="main-image">
+            <img id="main" src="assets/noghostjustshell/annleebox4.JPG">
+            <video id="main-video" controls loop playsinline muted style="display:none"></video>
+        </div>
+
+        <div class="thumbs">
+            <img src="assets/noghostjustshell/annleebox4.JPG" class="active">
+            <img src="assets/noghostjustshell/annleebox5.JPG" class="active">
+            <img src="assets/noghostjustshell/annleebox6.JPG" class="active">
+            <img src="assets/noghostjustshell/annleebox7.JPG" class="active">
+            <img src="assets/noghostjustshell/annleebox2.JPG" class="active">
+            <img src="assets/noghostjustshell/annleebox3.JPG" class="active">
+            <img src="assets/noghostjustshell/annleebox1.JPG" class="active">
+            <video src="assets/noghostjustshell/annleebox.MOV" playsinline preload="metadata"></video>
+        </div>
+
+        <div class="details" style="color: rgb(255, 255, 255);">
+            <h2>No Ghost Just a Shell</h2>
+            <p>(2026)</p>
+            <ul>
+                <li>4.81"x5.06"x3.06"</li>
+                <li>Package design</li>
+                <li>Text sourced from <em>Girlhood and the Plastic Image</em> by Heather
+                    Warren-Crow</li>
+
+            </ul>
+        </div>
+    </div>
+
+
+    <script>
+        var mainImg = document.getElementById('main');
+        var mainVideo = document.getElementById('main-video');
+        var thumbs = document.querySelectorAll('.thumbs img, .thumbs video');
+
+        thumbs.forEach(function (thumb) {
+            thumb.addEventListener('click', function () {
+                if (thumb.tagName === 'VIDEO') {
+                    mainVideo.src = thumb.getAttribute('src');
+                    mainVideo.style.display = 'block';
+                    mainImg.style.display = 'none';
+                    mainVideo.play();
+                } else {
+                    mainVideo.pause();
+                    mainVideo.style.display = 'none';
+                    mainImg.src = thumb.src;
+                    mainImg.style.display = 'block';
+                }
+                thumbs.forEach(function (t) { t.classList.remove('active'); });
+                thumb.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+<footer>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <p>LINKS</p>
+    <p><a href="mailto:anneliejapp@gmail.com">anneliejapp@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/3d_kawaiii/">IG: 3D_kawaiii</a></p>
+    <p>ANNELIE JAPP 2026</p>
+</footer>
+
+</html>

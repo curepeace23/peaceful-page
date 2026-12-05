@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    position: relative;
+    background: url(assets/outside3.jpg)no-repeat center center fixed;
+    background-size: cover;
+}
+
+.projects {
+    align-content: center;
+}
+
+marquee {
+    font-weight: 800;
+    align-content: center;
+    font-size: larger;
+    text-shadow: 0 0 4px rgb(255, 255, 255);
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    background-image: url('assets/outside2.jpg');
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: background-image 0.3s;
+}
+
+header.alt-bg {
+    background-image: url('assets/outside2.jpg');
+}
+
+
+h1 {
+    text-align: center;
+    height: 60px;
+    font-family: "parfumerie-script", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 100px;
+
+}
+
+.poem {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 17px;
+    font-family: "sets-grotesk-m", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 0 0 4px rgb(255, 0, 0);
+    margin-bottom: 50px;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 10px;
+    color: rgb(255, 255, 255);
+}
+
+
+.projects {
+    display: flex;
+    justify-content: center;
+}
+
+.data-table {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+
+.grid {
+    margin: 0;
+    padding: 0;
+}
+
+.item {
+    width: 33.333%;
+    margin: 0;
+    padding: 20px;
+    isolation: isolate;
+}
+
+.item::before {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    background: linear-gradient(white);
+    filter: blur(13px);
+    z-index: -1;
+}
+
+.item img,
+.item video {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: blur(8px);
+    transition: filter 0.3s;
+}
+
+.item:hover {
+    z-index: 10;
+}
+
+.item:hover img,
+.item:hover video {
+    filter: blur(0);
+}
+
+.caption {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 15%;
+    font-size: 14px;
+    text-align: center;
+    color: white;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    text-shadow: 0 0 4px black;
+    pointer-events: none;
+    z-index: 1;
+}
+
+footer {
+    padding: 20px;
+    font-size: 14px;
+    color: white;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    text-shadow: 0 0 4px black;
+    z-index: 1;
+}
+
+a:link,
+a:visited {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(255, 0, 0);
+}

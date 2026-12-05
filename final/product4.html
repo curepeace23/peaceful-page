@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+
+    <title></title>
+    <link rel="stylesheet" href="product4.css">
+    <link rel="stylesheet" href="https://use.typekit.net/vkd7via.css">
+</head>
+
+<body>
+    <div class="projects" style="color: red;">
+        <marquee>2026 No Ghost Just a Shell© 2025 Blood Rave© 2025 Sacred Geometry© 2025 Evolve/Lovvee© 2024 I Still
+            Believe
+            in
+            Your Eyes© 2024 Cyan©</marquee>
+    </div>
+
+
+    <div class="product">
+        <div class="main-image">
+            <img id="main" src="assets/evolve/500pgfront.jpg">
+            <video id="main-video" controls loop playsinline muted style="display:none"></video>
+        </div>
+
+        <div class="thumbs">
+            <img src="assets/evolve/500pgfront.jpg" class="active">
+            <img src="assets/evolve/500pgback.jpg">
+            <video src="assets/evolve/500pgflip.MOV" muted playsinline preload="metadata"></video>
+            <video src="assets/evolve/500pg.mp4" muted playsinline preload="metadata"></video>
+        </div>
+
+        <div class="details" style="color: rgb(255, 255, 255);">
+            <h2>EVOLVE/LOVVEE</h2>
+            <p>(2025)</p>
+            <ul>
+                <li>8.5"x5.5"</li>
+                <li>250 pages</li>
+                <li>Vellum paper</li>
+                <li>Screw-post bound</li>
+
+            </ul>
+        </div>
+    </div>
+
+
+    <script>
+        var mainImg = document.getElementById('main');
+        var mainVideo = document.getElementById('main-video');
+        var thumbs = document.querySelectorAll('.thumbs img, .thumbs video');
+
+        thumbs.forEach(function (thumb) {
+            thumb.addEventListener('click', function () {
+                if (thumb.tagName === 'VIDEO') {
+                    mainVideo.src = thumb.getAttribute('src');
+                    mainVideo.style.display = 'block';
+                    mainImg.style.display = 'none';
+                    mainVideo.play();
+                } else {
+                    mainVideo.pause();
+                    mainVideo.style.display = 'none';
+                    mainImg.src = thumb.src;
+                    mainImg.style.display = 'block';
+                }
+                thumbs.forEach(function (t) { t.classList.remove('active'); });
+                thumb.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+<footer>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <p>LINKS</p>
+    <p><a href="mailto:anneliejapp@gmail.com">anneliejapp@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/3d_kawaiii/">IG: 3D_kawaiii</a></p>
+    <p>ANNELIE JAPP 2026</p>
+</footer>
+
+</html>

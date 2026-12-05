@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+
+    <title></title>
+    <link rel="stylesheet" href="product2.css">
+    <link rel="stylesheet" href="https://use.typekit.net/vkd7via.css">
+</head>
+
+<body>
+    <div class="projects" style="color: red;">
+        <marquee>2026 No Ghost Just a Shell© 2025 Blood Rave© 2025 Sacred Geometry© 2025 Evolve/Lovvee© 2024 I Still
+            Believe
+            in
+            Your Eyes© 2024 Cyan©</marquee>
+
+    </div>
+
+
+    <div class="product">
+        <div class="main-image">
+            <img id="main" src="assets/sacredgeometry/sacred-cover.png">
+        </div>
+
+        <div class="thumbs">
+            <img src="assets/sacredgeometry/sacred-cover.png" class="active">
+            <img src="assets/sacredgeometry/pg3.jpg">
+            <img src="assets/sacredgeometry/pg4.jpg">
+            <img src="assets/sacredgeometry/pg5.jpg">
+            <img src="assets/sacredgeometry/pg6.jpg">
+            <img src="assets/sacredgeometry/pg7.jpg">
+            <img src="assets/sacredgeometry/pg8.jpg">
+            <img src="assets/sacredgeometry/pg9.jpg">
+            <img src="assets/sacredgeometry/pg10.png">
+
+
+        </div>
+
+        <div class="details" style="color: rgb(255, 255, 255);">
+            <h2>Sacred Geometry</h2>
+            <p>(2025)</p>
+            <ul>
+                <li>5.5"x8.5"</li>
+                <li>16 pages</li>
+                <li>Saddle-stitched booklet</li>
+            </ul>
+        </div>
+    </div>
+
+
+    <script>
+        var main = document.getElementById('main');
+        var thumbs = document.querySelectorAll('.thumbs img');
+
+        thumbs.forEach(function (thumb) {
+            thumb.addEventListener('click', function () {
+                main.src = thumb.src;
+                thumbs.forEach(function (t) { t.classList.remove('active'); });
+                thumb.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+<footer>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <p>LINKS</p>
+    <p><a href="mailto:anneliejapp@gmail.com">anneliejapp@gmail.com</a></p>
+    <p><a href="https://www.instagram.com/3d_kawaiii/">IG: 3D_kawaiii</a></p>
+    <p>ANNELIE JAPP 2026</p>
+</footer>
+
+</html>
